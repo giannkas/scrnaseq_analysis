@@ -77,7 +77,7 @@ target/
 
 # Jupyter Notebook
 .ipynb_checkpointsi
-.ipynb
+*.ipynb
 
 # IPython
 profile_default/
