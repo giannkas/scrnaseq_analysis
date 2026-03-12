@@ -1,0 +1,25 @@
+name: scrna-seq-env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - scanpy
+  - anndata
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - scvelo
+  - loompy
+  - python-igraph
+  - louvain
+  - leidenalg
+  - harmonypy
+  - pip:
+    - pyscenic
+    - jupytext
+    - ipykernel
