@@ -13,8 +13,8 @@ Caron, M., St-Onge, P., Sontag, T. et al. Single-cell analysis of childhood leuk
 ### Data Access
 The raw count matrices and FASTQ files can be downloaded here:
 ```bash
-wget [https://single-cell-transcriptomics-python.s3.eu-central-1.amazonaws.com/course_data.tar.gz](https://single-cell-transcriptomics-python.s3.eu-central-1.amazonaws.com/course_data.tar.gz)
-tar -xzvf course_data.tar.gz
+wget https://single-cell-transcriptomics-python.s3.eu-central-1.amazonaws.com/course_data.tar.gz
+tar -xvf course_data.tar.gz
 rm course_data.tar.gz
 ```
 
@@ -71,7 +71,7 @@ For the notebooks to work out-of-the-box with your data, I suggest organizing yo
 
 ```bash
 .
-├── 01_scrna_seq_cell_ranger_qc.ipynb
+├── 01_scrna_seq_analysis_tools_qc.ipynb
 ├── 02_scrna_seq_normalization_scaling.ipynb
 ├── ... (other notebooks)
 ├── course_data/           <-- Place the downloaded/extracted data here
