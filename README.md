@@ -36,7 +36,7 @@ Explores PCA (Principal Component Analysis) to capture major variance and UMAP f
 Demonstrates the use of the Harmony algorithm to integrate samples from different batches, ensuring that clusters are formed by cell type rather than technical origin.
 
 ### 05: Clustering
-Applies graph-based clustering using Louvain and Leiden algorithms. It explores how changing the "resolution" parameter affects the granularity of identified cell populations.
+Applies graph-based clustering using the Leiden algorithm. It explores how changing the "resolution" parameter affects the granularity of identified cell populations.
 
 ### 06: Annotation & Visualization
 Focuses on identifying marker genes for clusters and performing cell type annotation. Includes a demonstration of Label Transfer (mapping labels from a reference to a new dataset) using sc.tl.ingest.
